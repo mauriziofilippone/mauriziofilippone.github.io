@@ -24,3 +24,6 @@ package-lock.json
 
 # Ignore editor backup files
 *~
+
+# Local folder of old template files, not part of the site
+_to_delete/
