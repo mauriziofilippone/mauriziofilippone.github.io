@@ -40,6 +40,8 @@ https://mauriziofilippone.github.io. Repo: `mauriziofilippone/mauriziofilippone.
 
 - `jekyll-titles-from-headings` (bundled in `github-pages`) auto-promotes the first heading to the page title, which duplicated headings. It is disabled in `_config.yml` (`titles_from_headings: enabled: false`).
 - Teaching, Publications, CV and Contact intentionally show no page title. `_layouts/archive.html` has an `{% if page.title %}` guard on the h1 (the CV uses that layout); `single.html` already had one. Do not add `title:` back to those pages.
+- GitHub Pages renders every Markdown file, even without front matter (`jekyll-optional-front-matter`). CLAUDE.md quoted a Liquid tag and broke every build until it was added to `exclude:` in `_config.yml`. Keep repo-only Markdown files in that list. A local build does not catch this.
+- After pushing, check that the "pages build and deployment" run succeeded (public API: `https://api.github.com/repos/mauriziofilippone/mauriziofilippone.github.io/actions/runs?per_page=3`); a failed build leaves the old site live with no other sign.
 - Styling tweaks (h2 accent bar, spacing) are in `assets/css/main.scss`; page-specific CSS for research and the highlight card sits in `<style>` blocks inside `research.md` and `about.md`.
 
 ## Style
