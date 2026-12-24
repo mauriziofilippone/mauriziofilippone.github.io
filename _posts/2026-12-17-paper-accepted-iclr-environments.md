@@ -1,6 +1,6 @@
 ---
 title: "Paper 'Learning Environment Distributions for Robust Image Classification' accepted at ICLR 2027"
-date: 2026-12-24
+date: 2026-12-17
 categories: news
 ---
 
